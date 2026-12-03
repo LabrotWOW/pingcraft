@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "pingcraft",
+	"version": "${version}",
+	"name": "PingCraft — лаг-симулятор",
+	"description": "Клиентский симулятор пинга: задерживает действия игрока, показывает пинг на экране и позволяет пройти Minecraft с пингом от 0 до 3000 мс.",
+	"authors": [
+		"PingCraft"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/pingcraft/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"ru.pingcraft.PingCraftClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "pingcraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
