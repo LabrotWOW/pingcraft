@@ -3,11 +3,14 @@
 	"id": "pingcraft",
 	"version": "${version}",
 	"name": "PingCraft — лаг-симулятор",
-	"description": "Клиентский симулятор пинга: задерживает действия игрока, показывает пинг на экране и позволяет пройти Minecraft с пингом от 0 до 3000 мс.",
+	"description": "Клиентский симулятор пинга: задерживает блоки, удары, инвентарь, обзор и ходьбу, показывает пинг на экране. Пинг от 0 до 60 000 мс.",
 	"authors": [
-		"PingCraft"
+		"LabrotWOW"
 	],
-	"contact": {},
+	"contact": {
+		"homepage": "https://github.com/LabrotWOW/pingcraft",
+		"sources": "https://github.com/LabrotWOW/pingcraft"
+	},
 	"license": "MIT",
 	"icon": "assets/pingcraft/icon.png",
 	"environment": "client",

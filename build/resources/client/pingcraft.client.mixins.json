@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "ru.pingcraft.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientInputMixin",
+		"MultiPlayerGameModeMixin",
+		"MouseHandlerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
